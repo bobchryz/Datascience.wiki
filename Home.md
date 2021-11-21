@@ -6,6 +6,8 @@ PREDICTING THE FUTURE PRICE OF USED CARS.
 SUBMITTED BY:
 CHRISTOPHER BASUMATARY 
 
+***
+
  
 # ABSTRACT
 
@@ -14,11 +16,11 @@ In this project, we analyse the key parameters that determine the price of a use
 
 # HISTORY / LITERATURE REVIEW
 
-* ●	Enes Gokce; January 10, 2020 - Predicting Used Car Prices with Machine Learning Techniques
-* ●	Jose Manuel Garcis Portillo; October 14, 2020; End-to-end Data science Project: Predicting used car prices using Regression
-* ●	Akhil Anand; December 28, 2020; End-to-end Project on Used Car Price Prediction
-* ●	Kshitij Kumbar, Pranav Gadre, and Varun Nayak; 2019 - CS 229; Project Report: Predicting Used Car Prices
-* ●	Lloyd Marina; June 1, 2016 - Buying and Selling Cars with Big Data
+* 	Enes Gokce; January 10, 2020 - Predicting Used Car Prices with Machine Learning Techniques
+* 	Jose Manuel Garcis Portillo; October 14, 2020; End-to-end Data science Project: Predicting used car prices using Regression
+* 	Akhil Anand; December 28, 2020; End-to-end Project on Used Car Price Prediction
+* 	Kshitij Kumbar, Pranav Gadre, and Varun Nayak; 2019 - CS 229; Project Report: Predicting Used Car Prices
+* 	Lloyd Marina; June 1, 2016 - Buying and Selling Cars with Big Data
  
 # INTRODUCTION
 The need for comfortable traveling gave rise to the usage of cars but due to the high prices of new cars, people have started to look for used ones. This has given rise to the used car market, which on its own has become a booming industry. This can also be ascertained by the emergence of numerous online portals for reselling used cars. The need for both the customer and the seller to be well-informed about the trends and patterns that determine the value of a used car in the market is increasing. 
