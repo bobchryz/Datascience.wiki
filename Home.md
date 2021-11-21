@@ -1,4 +1,4 @@
-BDA AND MLAI PROJECT
+# BDA AND MLAI PROJECT
 ANALYZING BIG DATA
 &
 PREDICTING THE FUTURE PRICE OF USED CARS.
@@ -7,12 +7,12 @@ SUBMITTED BY:
 CHRISTOPHER BASUMATARY 
 
  
-ABSTRACT
+# ABSTRACT
 
 In this project, we analyse the key parameters that determine the price of a used car. Also, we investigate the application of machine learning techniques to predict the prices of used cars in the future. Machine Learning models are used to predict the future prices of used cars on the basis of certain parameters. Pricing analytics play an important role for the companies that put these vehicles on sale and for the individuals out to buy the vehicle. These predictions are based on historical data collected from Kaggle. The predictions are evaluated and compared in order to find the best time to buy or sell a used car. 
 
 
-HISTORY / LITERATURE REVIEW
+# HISTORY / LITERATURE REVIEW
 
 ●	Enes Gokce; January 10, 2020 - Predicting Used Car Prices with Machine Learning Techniques
 ●	Jose Manuel Garcis Portillo; October 14, 2020; End-to-end Data science Project: Predicting used car prices using Regression
@@ -20,33 +20,30 @@ HISTORY / LITERATURE REVIEW
 ●	Kshitij Kumbar, Pranav Gadre, and Varun Nayak; 2019 - CS 229; Project Report: Predicting Used Car Prices
 ●	Lloyd Marina; June 1, 2016 - Buying and Selling Cars with Big Data
  
-INTRODUCTION
+# INTRODUCTION
 The need for comfortable traveling gave rise to the usage of cars but due to the high prices of new cars, people have started to look for used ones. This has given rise to the used car market, which on its own has become a booming industry. This can also be ascertained by the emergence of numerous online portals for reselling used cars. The need for both the customer and the seller to be well-informed about the trends and patterns that determine the value of a used car in the market is increasing. 
 Determining the price of a used car is a challenging task, due to the many factors that drive a used vehicle’s price on the market. The focal point of the project is to develop a machine learning model that can accurately predict the price of used cars based on various factors, in order to make an informed purchase decision. The factors that will be considered for making predictions will be “car_model”, “buying_price”, “make_year”, “vehicle_age”, “seller_type”, “mileage”, “engine_type”, “transmission_type”, “max power” and “seats”. The price of a used car depends on many factors. But, all customers do not consider all these factors due to their non-availability or customers’ time constraints. So, we aim to find the key factors that buyers can use to make the optimum purchase decision.
  
 
-BUSINESS RESEARCH OBJECTIVES
+B# USINESS RESEARCH OBJECTIVES
 
 Objective 1: To clean the Data to perform Big Data Analysis and make it ready to run a regression.
 Objective 2: Using Machine Learning model to perform predictive analysis to predict the future value of the vehicle.
 
-METHODOLOGY
+# METHODOLOGY
 
 Data Extraction
 Data were selected from kaggle.com which is basically a dataset from cardekho.com. It is structured data with labeled columns as features. Data had the presence of noise and outliers. 
 The original dataset consisted of 20027 rows including headers and 14 columns. Information on the following were available- Vehicle_Name, buying_price, make_year, vehicle_age, seller_type, km_driven, owner_type, fuel_type, transmmission_type, mileage, engine, max_powe_bhp, seats.
 
  
-Data Transformation
+## Data Transformation
 Original dataset: https://docs.google.com/spreadsheets/d/1iT1bluZuEcKhy-4mLfpHbTv9fwCp9gH9oYqlaa_2-Ho/edit?usp=sharing
 
- 
-Fig: Screenshot of transformed Dataset
-A complete cleansing and transformation was performed using Pyspark in order to get the optimal dataset. Three least effective features namely engine, max_powe_bhp and seats were removed using drop function df.dropna(). It is because these features had the maximum null data which was affecting the overall analysis. Total over 10,000 rows with null data in columns were removed. 
+A complete cleansing and transformation were performed using Pyspark in order to get the optimal dataset. Three least effective features namely engine, max_powe_bhp and seats were removed using drop function df.dropna(). It is because these features had the maximum null data which was affecting the overall analysis. Total over 10,000 rows with null data in columns were removed. 
 An outlier data was found very distant from the other values so a filter function was used to remove vehicle_age above “<100”. Filter was also used to remove negative values as it is not practically possible to have age or sell value in negative. 
-Some of the schemas of the dataset were being read as string instead of integers for which the transformation was required in order to make the grouping effective for analysis. Since buying_price and selling_price had decimals, we had to transform it to a data with no decimals by using multiplication with 10000. For example 1.3 L was transformed into 1,30,000. This cleaned data can now be used for Machine Learning purposes. 
+Some of the schemas of the dataset were being read as strings instead of integers for which the transformation was required in order to make the grouping effective for analysis. Since buying_price and selling_price had decimals, we had to transform it to data with no decimals by using multiplication with 10000. For example 1.3 L was transformed into 1,30,000. This cleaned data can now be used for Machine Learning purposes. 
   
-Fig: Comparison of  schemas before and after dropping  the null values
  
 
 Some of the useful libraries that was used during the cleansing were: 
@@ -60,7 +57,8 @@ Some of the useful libraries that was used during the cleansing were:
 ●	GroupBy was used to see the overall counts and average selling price of a particular vehicle. 
 ●	import plotly.express as px
  
-Data Analysis
+## Data Analysis
+
 Observation: 
 ●	It is observed that most of the cars were being sold by Dealers. 
 ●	Individual sellers were in 60:40 ratio when compared to Dealers
@@ -136,18 +134,19 @@ Now the testing data model will be done in the same way – fit into the machine
 
 Deployment Environment
 Google Colaboratory is the environment that is used. It is a free Jupyter Notebook Environment which runs in the cloud and stores notebooks in Google Drive. It is an open-source environment hosted by Google well suited for machine learning and data analysis. It can be accessed freely through the browser and is useful in Machine Learning projects.
-EVALUATION CRITERIA
+
+# EVALUATION CRITERIA
 R-Squared Error Calculation: 
 It is used for determining the accuracy of the prediction models. It is a representation of the variance of the response variable captured by the regression model. It is used in the evaluation of performance of regression models. It measures how close the data are fitted in the regression line.
  
  
  
-RESULT
+# RESULT
 
 An accuracy of 0.65 or 65% was achieved. Our prediction model can predict the price of a used car with 65% accuracy. We were able to find the accuracy of our prediction model using the following evaluation measures. We used R squared mean, mean absolute error and mean squared error. From this we were able to calculate the accuracy of the model.
 
 
-FINDINGS,LIMITATIONS AND FUTURE WORKS
+# FINDINGS,LIMITATIONS AND FUTURE WORKS
 Used car price prediction is possible using historical data. We are able to achieve accuracy to an extent while predicting the prices. But accuracy beyond a point was not achievable. This was due to limitations in data. Large number of values are missing or null. So we have to remove these during the cleaning process. Some of the columns had to be removed due to a large number of null values. This reduced the number of available parameters. Data availability is the main limitation faced during the project.
 
 Secondly, the outliers also pose a problem to prediction and accuracy. Outliers in the dataset have to be removed. This further reduces the dataset. So, problems in the dataset are a main limitation.
@@ -157,7 +156,7 @@ Future works can be done to improve accuracy of the prediction. More complete da
 
  
 
-REFERENCES
+# REFERENCES
 
 	GITHUB Link: https://github.com/bobchryz/Datascience 
 	Dataset: Kaggle
