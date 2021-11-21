@@ -29,8 +29,8 @@ Determining the price of a used car is a challenging task, due to the many facto
 
 # BUSINESS RESEARCH OBJECTIVES
 
-Objective 1: To clean the Data to perform Big Data Analysis and make it ready to run a regression.
-Objective 2: Using Machine Learning model to perform predictive analysis to predict the future value of the vehicle.
+* Objective 1: To clean the Data to perform Big Data Analysis and make it ready to run a regression. 
+* Objective 2: Using Machine Learning model to perform predictive analysis to predict the future value of the vehicle.`
 
 # METHODOLOGY
 
@@ -48,38 +48,34 @@ Some of the schemas of the dataset were being read as strings instead of integer
   
  
 
-Some of the useful libraries that was used during the cleansing were: 
-●	pip install pyspark #used to build the pyspark environment. It is a combination of Python and Spark. 
-●	from pyspark.sql import SQLContext #used to understand the sql queries. 
-●	import seaborn as sns #used for graphical representation.
-●	import matplotlib.pyplot as plt #used for graphical representation.
-●	import pandas as pd #used for analysing the data
-●	from pyspark.sql import SparkSession #used to launch temporary spark session
-●	spark = SparkSession.builder.getOrCreate() #this creates the spark session. 
-●	GroupBy was used to see the overall counts and average selling price of a particular vehicle. 
-●	import plotly.express as px
+Some of the useful libraries that were used during the cleansing were: 
+* 	pip install pyspark #used to build the pyspark environment. It is a combination of Python and Spark. 
+* 	from pyspark.sql import SQLContext #used to understand the sql queries. 
+* 	import seaborn as sns #used for graphical representation.
+* 	import matplotlib.pyplot as plt #used for graphical representation.
+* 	import pandas as pd #used for analysing the data
+* 	from pyspark.sql import SparkSession #used to launch temporary spark session
+* 	spark = SparkSession.builder.getOrCreate() #this creates the spark session. 
+* 	GroupBy was used to see the overall counts and average selling price of a particular vehicle. 
+* 	import plotly.express as px
  
 ## Data Analysis
 
-Observation: 
-●	It is observed that most of the cars were being sold by Dealers. 
-●	Individual sellers were in 60:40 ratio when compared to Dealers
-●	Least were being sold by Trustmark Dealership. 
-Observation:  
-●	Petrol cars were the most sold 
-●	Most sold brands Maruti & Hyundai.
+### Observation: 
+* It is observed that most of the cars were being sold by Dealers. 
+* Individual sellers were in 60:40 ratio when compared to Dealers
+* Least were being sold by Trustmark Dealership. 
+
+### Observation:  
+* Petrol cars were the most sold 
+* Most sold brands Maruti & Hyundai.
 
  
 
-●	A plotted graph for 3D representation of Selling Price, Vehicle Age and Kms Driven
+* A plotted graph for 3D representation of Selling Price, Vehicle Age and Kms Driven
+* Comparing year-wise total sales made by different sellers; only in 2019, individual sellers were able to sell more than dealers. Overall sales after the 2017 peak started to decline. 
  
-
-●	Comparing year-wise total sales made by different sellers; only in 2019, individual sellers were able to sell more than dealers. Overall sales after the 2017 peak started to decline. 
- 
-Chart pulled using Rapidminer Studio.
-
- 
-●	Overall selling price decreases as vehicle age increases. There is a slight increase in selling price at a later stage.
+* Overall selling price decreases as vehicle age increases. There is a slight increase in selling price at a later stage.
 
  
 ●	CNG vehicle: Average selling price is lesser than the average buying price. Therefore, it is not advisable to resell a CNG vehicle. 
