@@ -6,28 +6,6 @@ PREDICTING THE FUTURE PRICE OF USED CARS.
 SUBMITTED BY:
 CHRISTOPHER BASUMATARY 
  
-Table of Contents
-ABSTRACT	3
-HISTORY / LITERATURE REVIEW	3
-INTRODUCTION	4
-BUSINESS RESEARCH OBJECTIVES	5
-METHODOLOGY	5
-Data Extraction	5
-Data Transformation	6
-Data Analysis	8
-USED CAR PRICE PREDICTION	11
-Regression Models	11
-Model Selection and Justification	11
-ARCHITECTURE	12
-Logical and Technical Design	12
-Deployment Environment	15
-EVALUATION CRITERIA	16
-R-Squared Error Calculation:	16
-RESULT	17
-FINDINGS, LIMITATIONS AND FUTURE WORKS	17
-REFERENCES	18
-
-
 ABSTRACT
 
 In this project, we analyse the key parameters that determine the price of a used car. Also, we investigate the application of machine learning techniques to predict the prices of used cars in the future. Machine Learning models are used to predict the future prices of used cars on the basis of certain parameters. Pricing analytics play an important role for the companies that put these vehicles on sale and for the individuals out to buy the vehicle. These predictions are based on historical data collected from Kaggle. The predictions are evaluated and compared in order to find the best time to buy or sell a used car. 
