@@ -14,18 +14,18 @@ In this project, we analyse the key parameters that determine the price of a use
 
 # HISTORY / LITERATURE REVIEW
 
-●	Enes Gokce; January 10, 2020 - Predicting Used Car Prices with Machine Learning Techniques
-●	Jose Manuel Garcis Portillo; October 14, 2020; End-to-end Data science Project: Predicting used car prices using Regression
-●	Akhil Anand; December 28, 2020; End-to-end Project on Used Car Price Prediction
-●	Kshitij Kumbar, Pranav Gadre, and Varun Nayak; 2019 - CS 229; Project Report: Predicting Used Car Prices
-●	Lloyd Marina; June 1, 2016 - Buying and Selling Cars with Big Data
+* ●	Enes Gokce; January 10, 2020 - Predicting Used Car Prices with Machine Learning Techniques
+* ●	Jose Manuel Garcis Portillo; October 14, 2020; End-to-end Data science Project: Predicting used car prices using Regression
+* ●	Akhil Anand; December 28, 2020; End-to-end Project on Used Car Price Prediction
+* ●	Kshitij Kumbar, Pranav Gadre, and Varun Nayak; 2019 - CS 229; Project Report: Predicting Used Car Prices
+* ●	Lloyd Marina; June 1, 2016 - Buying and Selling Cars with Big Data
  
 # INTRODUCTION
 The need for comfortable traveling gave rise to the usage of cars but due to the high prices of new cars, people have started to look for used ones. This has given rise to the used car market, which on its own has become a booming industry. This can also be ascertained by the emergence of numerous online portals for reselling used cars. The need for both the customer and the seller to be well-informed about the trends and patterns that determine the value of a used car in the market is increasing. 
 Determining the price of a used car is a challenging task, due to the many factors that drive a used vehicle’s price on the market. The focal point of the project is to develop a machine learning model that can accurately predict the price of used cars based on various factors, in order to make an informed purchase decision. The factors that will be considered for making predictions will be “car_model”, “buying_price”, “make_year”, “vehicle_age”, “seller_type”, “mileage”, “engine_type”, “transmission_type”, “max power” and “seats”. The price of a used car depends on many factors. But, all customers do not consider all these factors due to their non-availability or customers’ time constraints. So, we aim to find the key factors that buyers can use to make the optimum purchase decision.
  
 
-B# USINESS RESEARCH OBJECTIVES
+# BUSINESS RESEARCH OBJECTIVES
 
 Objective 1: To clean the Data to perform Big Data Analysis and make it ready to run a regression.
 Objective 2: Using Machine Learning model to perform predictive analysis to predict the future value of the vehicle.
